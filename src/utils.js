@@ -1,4 +1,4 @@
-import wordLists from '../Badwords/badWords.json';
+import wordLists from '../Badwords/badWords.json' with { type: 'json' };
 
 export const checkBadWord = (userInput, langCode) => {
   const words = wordLists[langCode];
