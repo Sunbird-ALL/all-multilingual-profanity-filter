@@ -54,6 +54,7 @@ Currently, the library supports the following languages:
 - **Gujarati** (`gu`)
 - **Kannada** (`kn`)
 - **Nepali** (`ne`)
+- **Assamese** (`as`)
 
 To add support for additional languages, you can extend the `badWords.json` file with the desired language's profanity list.
 
